@@ -268,8 +268,6 @@ This project is licensed under the **MIT License**.
 
 **Full Stack Web Developer**
 
-- 🌐 Portfolio: https://royalgiri.fun
-- 💼 LinkedIn: https://www.linkedin.com/in/royal-raj-giri
 - 💻 GitHub: https://github.com/royaldeveloper-rajgiri
 
 ---
