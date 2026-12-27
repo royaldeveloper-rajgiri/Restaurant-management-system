@@ -97,7 +97,7 @@ Restaurant-Management-System/
 ### 1. Clone Repository
 
 ```bash
-git clone https://github.com/your-username/Restaurant-Management-System.git
+git clone https://github.com/royaldeveloper-rajgiri/Restaurant-management-system.git
 ```
 
 ### 2. Move Project
@@ -114,7 +114,7 @@ restaurant_management
 
 ### 4. Import SQL
 
-Import the SQL file from the `database` folder.
+The schema is created automatically by `db.php` on first run. Change the seeded admin password immediately after first login.
 
 ### 5. Configure Database
 
@@ -190,10 +190,6 @@ http://localhost/Restaurant-Management-System/
 - Customer Statistics
 
 ---
-
-## 📸 Screenshots
-
-Add screenshots here.
 
 ```
 screenshots/

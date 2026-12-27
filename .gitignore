@@ -1,0 +1,28 @@
+# Logs and errors
+error_log
+*.log
+logs/*
+!logs/.gitkeep
+
+# Secrets and local config
+.env
+config.php
+
+# Database dumps and local databases (keep only sanitized schema)
+*.sql
+!database/schema.sql
+*.db
+*.sqlite
+
+# Uploads and user content
+uploads/*
+!uploads/.gitkeep
+
+# Backups and archives
+*.zip
+*.tar.gz
+*.bak
+
+# OS junk
+.DS_Store
+Thumbs.db
